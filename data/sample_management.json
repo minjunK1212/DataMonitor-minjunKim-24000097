@@ -1,0 +1,57 @@
+{
+  "samples": [
+    {
+      "sample_id": "S-001",
+      "name": "Silicon Wafer 8-inch",
+      "average_production_time": 0.5,
+      "yield_rate": 0.92,
+      "inventory": 480
+    },
+    {
+      "sample_id": "S-002",
+      "name": "GaN Epitaxy 4-inch",
+      "average_production_time": 0.3,
+      "yield_rate": 0.78,
+      "inventory": 30
+    },
+    {
+      "sample_id": "S-003",
+      "name": "SiC Power Wafer 6-inch",
+      "average_production_time": 0.8,
+      "yield_rate": 0.92,
+      "inventory": 0
+    }
+  ],
+  "orders": [
+    {
+      "order_id": "ORD-001",
+      "sample_id": "S-001",
+      "customer_name": "S-Semi Research",
+      "quantity": 100,
+      "status": "RESERVED"
+    },
+    {
+      "order_id": "ORD-002",
+      "sample_id": "S-002",
+      "customer_name": "Fabless Corp",
+      "quantity": 200,
+      "status": "PRODUCING"
+    },
+    {
+      "order_id": "ORD-003",
+      "sample_id": "S-003",
+      "customer_name": "University Lab",
+      "quantity": 80,
+      "status": "REJECTED"
+    }
+  ],
+  "production_queue": [
+    {
+      "order_id": "ORD-002",
+      "sample_id": "S-002",
+      "required_quantity": 170,
+      "production_quantity": 218,
+      "queue_position": 1
+    }
+  ]
+}
